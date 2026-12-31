@@ -1,0 +1,71 @@
+{
+  "development_folder": "three_class_development_20261230_173014_783392",
+  "split_manifest_sha256": "5d3ccb4ea77d94546ca3a0c93125a7300b0fa86604c16a541e6b4c9e753482c0",
+  "temperature_bounds": [
+    0.05,
+    20.0
+  ],
+  "objective": "unweighted development NLL",
+  "temperatures": {
+    "convnextv2": {
+      "detection": {
+        "temperature": 1.7249597997698376,
+        "development_n": 1045,
+        "development_nll_before": 0.07352138903326232,
+        "development_nll_after": 0.06185987313256374,
+        "at_search_boundary": false,
+        "checkpoint_sha256": "3d90fc23d857775e30262126bdd775f69946cb6f1411d94710b16068d37bc687",
+        "score_representation": "log of float32 binary softmax probabilities clipped to [1e-12,1]"
+      },
+      "type": {
+        "temperature": 1.2102375001278762,
+        "development_n": 776,
+        "development_nll_before": 0.5186849951832231,
+        "development_nll_after": 0.5140666084228322,
+        "at_search_boundary": false,
+        "checkpoint_sha256": "d062f8603f19864ba57d903489edfcfecb1749bd0f2b2e2af350c6d42b38f0e7",
+        "score_representation": "log of float32 binary softmax probabilities clipped to [1e-12,1]"
+      },
+      "direct": {
+        "temperature": 1.2966572177210653,
+        "development_n": 1045,
+        "development_nll_before": 0.5248256656936012,
+        "development_nll_after": 0.5121189212483287,
+        "at_search_boundary": false,
+        "checkpoint_sha256": "610a37cde4e84df22dcd25bf371a6052fe76b9b49d8b6edfc7df0e6c6f6f50ac",
+        "score_representation": "raw direct logits"
+      }
+    },
+    "swinv2": {
+      "detection": {
+        "temperature": 1.2521125217152018,
+        "development_n": 1045,
+        "development_nll_before": 0.06768366211331958,
+        "development_nll_after": 0.06547107414116808,
+        "at_search_boundary": false,
+        "checkpoint_sha256": "afcf9e738b594c6e7858f1a0d69f6dfc5cc2e845de9d0ce2cce6f79f272cfc58",
+        "score_representation": "log of float32 binary softmax probabilities clipped to [1e-12,1]"
+      },
+      "type": {
+        "temperature": 1.0895857068079133,
+        "development_n": 776,
+        "development_nll_before": 0.5432670371164003,
+        "development_nll_after": 0.5424623695626417,
+        "at_search_boundary": false,
+        "checkpoint_sha256": "139b453120760e550987a3c20204e1fbe5fe85697e29ef12684461f621832cae",
+        "score_representation": "log of float32 binary softmax probabilities clipped to [1e-12,1]"
+      },
+      "direct": {
+        "temperature": 1.683007952465102,
+        "development_n": 1045,
+        "development_nll_before": 0.5611477769040657,
+        "development_nll_after": 0.5097782206835033,
+        "at_search_boundary": false,
+        "checkpoint_sha256": "0954179ef391f83d34bd81298f41b4152e4ac7f8db9f91b7fb719db81a7678f5",
+        "score_representation": "raw direct logits"
+      }
+    }
+  },
+  "test_files_opened_during_fit": false,
+  "limitation": "Same development partition selected the checkpoints; no independent calibration cohort."
+}

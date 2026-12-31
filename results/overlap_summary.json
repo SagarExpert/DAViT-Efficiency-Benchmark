@@ -1,0 +1,31 @@
+{
+  "reference_n": 5232,
+  "test_n": 624,
+  "identifier_status_counts": {
+    "no_identifier_overlap": 304,
+    "other_label_identifier_only": 320
+  },
+  "test_images_with_reference_byte_match": 0,
+  "test_images_with_reference_decoded_pixel_match": 0,
+  "strict_no_detected_overlap_n": 304,
+  "status_by_class": {
+    "NORMAL": {
+      "no_identifier_overlap": 234
+    },
+    "BACTERIAL": {
+      "other_label_identifier_only": 194,
+      "no_identifier_overlap": 48
+    },
+    "VIRAL": {
+      "other_label_identifier_only": 126,
+      "no_identifier_overlap": 22
+    }
+  },
+  "strict_counts_by_class": {
+    "NORMAL": 234,
+    "BACTERIAL": 48,
+    "VIRAL": 22
+  },
+  "pixel_check_limit": "Exact RGB pixels at original dimensions, not perceptual similarity or patient identity; near-duplicates and different resized/encoded pixels can be missed.",
+  "reference_scope": "Original train including fit and development plus original official validation; all comparisons are fixed-checkpoint, post-hoc sensitivity analyses."
+}

@@ -1,0 +1,16 @@
+{
+  "candidate_folder": "convnextv2_test_audit_20261230_161201_028775",
+  "baseline_gradcam_folder": "audited_gradcam_20261230_153801_208062",
+  "target_layer": "final compact-head GELU after residual depthwise spatial refinement",
+  "score": "pre-softmax logit",
+  "native_resolution": "8x8; bilinear upscale for visualization",
+  "selection": "same 8 Step 17 images plus candidate confusion-cell median-confidence representatives; matching target class also shown when models disagree",
+  "maps": 19,
+  "confidence_checks_passed": 19,
+  "blank_maps": 0,
+  "target_counts": {
+    "candidate_predicted": 16,
+    "matched_davit_target": 3
+  },
+  "note": "Grad-CAM indicates relative attribution, not validated lesion segmentation or clinical localization. Different target-layer spatial resolutions limit visual comparison; blank or CHECK maps must be disclosed."
+}

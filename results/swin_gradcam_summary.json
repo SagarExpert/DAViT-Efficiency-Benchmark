@@ -1,0 +1,17 @@
+{
+  "swin_audit": "swinv2_test_cpu_audit_20261230_170303_385602",
+  "davit_gradcam": "audited_gradcam_20261230_153801_208062",
+  "convnext_gradcam": "convnextv2_audited_gradcam_20261230_163754_876267",
+  "device": "cpu",
+  "target_layer": "final compact-head GELU after residual depthwise refinement",
+  "score": "pre-softmax logit",
+  "native_resolution": "8x8; bilinear upsampling",
+  "selection": "All Step 17 and Step 23 unique cases plus Swin median-confidence confusion-cell cases, deduplicated by task and path.",
+  "unique_task_image_cases": 24,
+  "maps": 26,
+  "confidence_checks_passed": 26,
+  "blank_maps": 0,
+  "class_matched_three_model_panels": 8,
+  "panels_with_blank_map": 0,
+  "limitations": "Class-matched relative attribution, not clinically validated lesion localization. DAViT and candidate target layer resolutions differ. Selected cases are illustrative rather than a representative clinical localization test."
+}

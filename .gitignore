@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research datasets
+data/
+external/
+chest_xray/
+
+# Python environments and caches
+dml_env/
+venv/
+.venv/
+__pycache__/
+
+# Model weights and feature caches
+saved_models/
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+
+# Raw experimental outputs and archives
+execution_logs/
+*.zip
+*.log
+
+# Credentials and editor settings
+.env
+.vscode/

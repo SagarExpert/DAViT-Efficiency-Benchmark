@@ -1,0 +1,13 @@
+torch==2.4.1
+torchvision==0.19.1
+torch-directml==0.2.5.dev240914
+transformers==4.46.3
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+Pillow==12.3.0
+huggingface-hub==0.36.2
+safetensors==0.8.0
+tqdm==4.70.1

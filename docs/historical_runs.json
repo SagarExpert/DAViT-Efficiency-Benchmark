@@ -1,0 +1,17 @@
+{
+  "davit": "baseline_audit_20261230_152801_057083",
+  "davit_gradcam": "audited_gradcam_20261230_153801_208062",
+  "baseline_efficiency": "baseline_efficiency_20261230_154410_607669",
+  "convnext_development": "convnextv2_development_20261230_160222_830301",
+  "convnextv2": "convnextv2_test_audit_20261230_161201_028775",
+  "integrity": "paired_integrity_audit_20261230_162140_832759",
+  "overlap": "group_overlap_sensitivity_20261230_162841_322764",
+  "convnext_gradcam": "convnextv2_audited_gradcam_20261230_163754_876267",
+  "swin_development": "swinv2_development_20261230_164800_015407",
+  "swinv2": "swinv2_test_cpu_audit_20261230_170303_385602",
+  "binary_statistics": "three_model_statistics_20261230_172017_866160",
+  "swin_gradcam": "swinv2_three_model_gradcam_20261230_172512_154718",
+  "three_development": "three_class_development_20261230_173014_783392",
+  "three_test": "three_class_test_audit_20261230_174306_423734",
+  "calibration": "temperature_calibration_20261230_181416_561226"
+}

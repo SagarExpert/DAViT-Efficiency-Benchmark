@@ -1,0 +1,1704 @@
+{
+  "pairs": [
+    {
+      "task": "detection",
+      "model_a": "davit",
+      "model_b": "convnextv2",
+      "n": 624,
+      "filename_proxy_groups": 427,
+      "bootstrap_seed": 42,
+      "bootstrap_replicates": 2000,
+      "both_correct": 521,
+      "a_only_correct": 79,
+      "b_only_correct": 8,
+      "both_wrong": 16,
+      "prediction_disagreements": 87,
+      "mcnemar_exact_image_level_p_unadjusted": 8.377941473730054e-16,
+      "metrics": {
+        "accuracy": {
+          "a": 0.9615384615384616,
+          "b": 0.8477564102564102,
+          "b_minus_a": -0.11378205128205132,
+          "a_95ci": [
+            0.945,
+            0.9764418330863474
+          ],
+          "b_95ci": [
+            0.8126093825053629,
+            0.8799368688687534
+          ],
+          "difference_95ci_proxy_group": [
+            -0.14622647126483446,
+            -0.08433543394563943
+          ]
+        },
+        "macro_f1": {
+          "a": 0.9586846170823218,
+          "b": 0.8189232531500573,
+          "b_minus_a": -0.13976136393226446,
+          "a_95ci": [
+            0.9412632880447723,
+            0.9747462528428623
+          ],
+          "b_95ci": [
+            0.7812786655294665,
+            0.8537797650584544
+          ],
+          "difference_95ci_proxy_group": [
+            -0.17560873739265886,
+            -0.1057399451579871
+          ]
+        },
+        "recall": {
+          "a": 0.9794871794871794,
+          "b": 0.9974358974358974,
+          "b_minus_a": 0.017948717948717996,
+          "a_95ci": [
+            0.9630519065863893,
+            0.9921880073051949
+          ],
+          "b_95ci": [
+            0.991666086350975,
+            1.0
+          ],
+          "difference_95ci_proxy_group": [
+            0.004597437519772196,
+            0.03552400468384076
+          ]
+        },
+        "specificity": {
+          "a": 0.9316239316239316,
+          "b": 0.5982905982905983,
+          "b_minus_a": -0.33333333333333337,
+          "a_95ci": [
+            0.899581589958159,
+            0.9631147540983607
+          ],
+          "b_95ci": [
+            0.5322390144780289,
+            0.6638315529266354
+          ],
+          "difference_95ci_proxy_group": [
+            -0.39406779661016944,
+            -0.27073055588339445
+          ]
+        },
+        "probability_roc_auc": {
+          "a": 0.9925432829278984,
+          "b": 0.9710716633793557,
+          "b_minus_a": -0.02147161954854271,
+          "a_95ci": [
+            0.9872395986204892,
+            0.9964971738048334
+          ],
+          "b_95ci": [
+            0.9569222729831152,
+            0.9828050999691559
+          ],
+          "difference_95ci_proxy_group": [
+            -0.033633670544894884,
+            -0.010603858684550346
+          ]
+        },
+        "brier_score_binary": {
+          "a": 0.03587829652176415,
+          "b": 0.12969100458754276,
+          "b_minus_a": 0.09381270806577861,
+          "a_95ci": [
+            0.022020276756540558,
+            0.05084845769596667
+          ],
+          "b_95ci": [
+            0.10325447350890835,
+            0.15985321812901887
+          ],
+          "difference_95ci_proxy_group": [
+            0.06943802174879214,
+            0.12156709202477381
+          ]
+        }
+      },
+      "mcnemar_exact_image_level_p_holm_six_tests": 4.188970736865027e-15
+    },
+    {
+      "task": "detection",
+      "model_a": "davit",
+      "model_b": "swinv2",
+      "n": 624,
+      "filename_proxy_groups": 427,
+      "bootstrap_seed": 42,
+      "bootstrap_replicates": 2000,
+      "both_correct": 522,
+      "a_only_correct": 78,
+      "b_only_correct": 7,
+      "both_wrong": 17,
+      "prediction_disagreements": 85,
+      "mcnemar_exact_image_level_p_unadjusted": 2.7959374761947534e-16,
+      "metrics": {
+        "accuracy": {
+          "a": 0.9615384615384616,
+          "b": 0.8477564102564102,
+          "b_minus_a": -0.11378205128205132,
+          "a_95ci": [
+            0.945,
+            0.9764418330863474
+          ],
+          "b_95ci": [
+            0.8130299328611224,
+            0.8777106983144135
+          ],
+          "difference_95ci_proxy_group": [
+            -0.14741076378332946,
+            -0.08594889215636574
+          ]
+        },
+        "macro_f1": {
+          "a": 0.9586846170823218,
+          "b": 0.8189232531500573,
+          "b_minus_a": -0.13976136393226446,
+          "a_95ci": [
+            0.9412632880447723,
+            0.9747462528428623
+          ],
+          "b_95ci": [
+            0.7810915024908238,
+            0.8520078795787475
+          ],
+          "difference_95ci_proxy_group": [
+            -0.1756707727488081,
+            -0.10763275935105918
+          ]
+        },
+        "recall": {
+          "a": 0.9794871794871794,
+          "b": 0.9974358974358974,
+          "b_minus_a": 0.017948717948717996,
+          "a_95ci": [
+            0.9630519065863893,
+            0.9921880073051949
+          ],
+          "b_95ci": [
+            0.9910704276105061,
+            1.0
+          ],
+          "difference_95ci_proxy_group": [
+            0.005880642954856341,
+            0.03292194092826994
+          ]
+        },
+        "specificity": {
+          "a": 0.9316239316239316,
+          "b": 0.5982905982905983,
+          "b_minus_a": -0.33333333333333337,
+          "a_95ci": [
+            0.899581589958159,
+            0.9631147540983607
+          ],
+          "b_95ci": [
+            0.5288838797814207,
+            0.6639360655737705
+          ],
+          "difference_95ci_proxy_group": [
+            -0.39506421744324965,
+            -0.27499436936936944
+          ]
+        },
+        "probability_roc_auc": {
+          "a": 0.9925432829278984,
+          "b": 0.9694827964058733,
+          "b_minus_a": -0.02306048652202508,
+          "a_95ci": [
+            0.9872395986204892,
+            0.9964971738048334
+          ],
+          "b_95ci": [
+            0.9558513553992011,
+            0.9805434341826963
+          ],
+          "difference_95ci_proxy_group": [
+            -0.03381857798533443,
+            -0.013700083783006118
+          ]
+        },
+        "brier_score_binary": {
+          "a": 0.03587829652176415,
+          "b": 0.1353347796386404,
+          "b_minus_a": 0.09945648311687626,
+          "a_95ci": [
+            0.022020276756540558,
+            0.05084845769596667
+          ],
+          "b_95ci": [
+            0.10923215905712486,
+            0.16561624446925877
+          ],
+          "difference_95ci_proxy_group": [
+            0.07539424055004522,
+            0.12711793377249492
+          ]
+        }
+      },
+      "mcnemar_exact_image_level_p_holm_six_tests": 1.677562485716852e-15
+    },
+    {
+      "task": "detection",
+      "model_a": "convnextv2",
+      "model_b": "swinv2",
+      "n": 624,
+      "filename_proxy_groups": 427,
+      "bootstrap_seed": 42,
+      "bootstrap_replicates": 2000,
+      "both_correct": 503,
+      "a_only_correct": 26,
+      "b_only_correct": 26,
+      "both_wrong": 69,
+      "prediction_disagreements": 52,
+      "mcnemar_exact_image_level_p_unadjusted": 1.0,
+      "metrics": {
+        "accuracy": {
+          "a": 0.8477564102564102,
+          "b": 0.8477564102564102,
+          "b_minus_a": 0.0,
+          "a_95ci": [
+            0.8126093825053629,
+            0.8799368688687534
+          ],
+          "b_95ci": [
+            0.8130299328611224,
+            0.8777106983144135
+          ],
+          "difference_95ci_proxy_group": [
+            -0.023299920717299777,
+            0.021911816812826616
+          ]
+        },
+        "macro_f1": {
+          "a": 0.8189232531500573,
+          "b": 0.8189232531500573,
+          "b_minus_a": 0.0,
+          "a_95ci": [
+            0.7812786655294665,
+            0.8537797650584544
+          ],
+          "b_95ci": [
+            0.7810915024908238,
+            0.8520078795787475
+          ],
+          "difference_95ci_proxy_group": [
+            -0.030755103692540114,
+            0.029464972793248202
+          ]
+        },
+        "recall": {
+          "a": 0.9974358974358974,
+          "b": 0.9974358974358974,
+          "b_minus_a": 0.0,
+          "a_95ci": [
+            0.991666086350975,
+            1.0
+          ],
+          "b_95ci": [
+            0.9910704276105061,
+            1.0
+          ],
+          "difference_95ci_proxy_group": [
+            -0.007853918456528048,
+            0.007633587786259555
+          ]
+        },
+        "specificity": {
+          "a": 0.5982905982905983,
+          "b": 0.5982905982905983,
+          "b_minus_a": 0.0,
+          "a_95ci": [
+            0.5322390144780289,
+            0.6638315529266354
+          ],
+          "b_95ci": [
+            0.5288838797814207,
+            0.6639360655737705
+          ],
+          "difference_95ci_proxy_group": [
+            -0.06000214592274683,
+            0.056457326629228186
+          ]
+        },
+        "probability_roc_auc": {
+          "a": 0.9710716633793557,
+          "b": 0.9694827964058733,
+          "b_minus_a": -0.0015888669734823724,
+          "a_95ci": [
+            0.9569222729831152,
+            0.9828050999691559
+          ],
+          "b_95ci": [
+            0.9558513553992011,
+            0.9805434341826963
+          ],
+          "difference_95ci_proxy_group": [
+            -0.01058409864432378,
+            0.007229908560704366
+          ]
+        },
+        "brier_score_binary": {
+          "a": 0.12969100458754276,
+          "b": 0.1353347796386404,
+          "b_minus_a": 0.005643775051097644,
+          "a_95ci": [
+            0.10325447350890835,
+            0.15985321812901887
+          ],
+          "b_95ci": [
+            0.10923215905712486,
+            0.16561624446925877
+          ],
+          "difference_95ci_proxy_group": [
+            -0.009997145116306913,
+            0.02180624974268238
+          ]
+        }
+      },
+      "mcnemar_exact_image_level_p_holm_six_tests": 1.0
+    },
+    {
+      "task": "type",
+      "model_a": "davit",
+      "model_b": "convnextv2",
+      "n": 390,
+      "filename_proxy_groups": 202,
+      "bootstrap_seed": 43,
+      "bootstrap_replicates": 2000,
+      "both_correct": 326,
+      "a_only_correct": 15,
+      "b_only_correct": 26,
+      "both_wrong": 23,
+      "prediction_disagreements": 41,
+      "mcnemar_exact_image_level_p_unadjusted": 0.11727520595741225,
+      "metrics": {
+        "accuracy": {
+          "a": 0.8743589743589744,
+          "b": 0.9025641025641026,
+          "b_minus_a": 0.028205128205128216,
+          "a_95ci": [
+            0.8223379047369074,
+            0.9168817956280141
+          ],
+          "b_95ci": [
+            0.8527117739579823,
+            0.9416093827510452
+          ],
+          "difference_95ci_proxy_group": [
+            -0.002848188455710141,
+            0.06400256410256415
+          ]
+        },
+        "macro_f1": {
+          "a": 0.8560766386250838,
+          "b": 0.8919951026119404,
+          "b_minus_a": 0.03591846398685661,
+          "a_95ci": [
+            0.8006197809172408,
+            0.9014723359604124
+          ],
+          "b_95ci": [
+            0.8385972963186131,
+            0.9336413601586772
+          ],
+          "difference_95ci_proxy_group": [
+            -0.0025291918856730653,
+            0.07739135375868399
+          ]
+        },
+        "recall": {
+          "a": 0.6824324324324325,
+          "b": 0.777027027027027,
+          "b_minus_a": 0.09459459459459452,
+          "a_95ci": [
+            0.5812457770270271,
+            0.7801418439716312
+          ],
+          "b_95ci": [
+            0.6710484676882078,
+            0.8680694951338199
+          ],
+          "difference_95ci_proxy_group": [
+            0.014181899910098914,
+            0.17764284426820465
+          ]
+        },
+        "specificity": {
+          "a": 0.9917355371900827,
+          "b": 0.9793388429752066,
+          "b_minus_a": -0.012396694214876103,
+          "a_95ci": [
+            0.9781659388646288,
+            1.0
+          ],
+          "b_95ci": [
+            0.9596321246677353,
+            0.9957987588340775
+          ],
+          "difference_95ci_proxy_group": [
+            -0.0346153846153846,
+            0.00881057268722463
+          ]
+        },
+        "probability_roc_auc": {
+          "a": 0.9521722135358497,
+          "b": 0.9563602859057403,
+          "b_minus_a": 0.004188072369890605,
+          "a_95ci": [
+            0.8973512331810988,
+            0.9882475574890632
+          ],
+          "b_95ci": [
+            0.9024484274567498,
+            0.9898658480270023
+          ],
+          "difference_95ci_proxy_group": [
+            -0.008947704282724853,
+            0.018965231054299144
+          ]
+        },
+        "brier_score_binary": {
+          "a": 0.09517151391025087,
+          "b": 0.08528514260354624,
+          "b_minus_a": -0.009886371306704639,
+          "a_95ci": [
+            0.06645968581091091,
+            0.1329934250490267
+          ],
+          "b_95ci": [
+            0.06282563031242504,
+            0.11788155695479198
+          ],
+          "difference_95ci_proxy_group": [
+            -0.025386926415358106,
+            0.0039434023004130845
+          ]
+        }
+      },
+      "mcnemar_exact_image_level_p_holm_six_tests": 0.469100823829649
+    },
+    {
+      "task": "type",
+      "model_a": "davit",
+      "model_b": "swinv2",
+      "n": 390,
+      "filename_proxy_groups": 202,
+      "bootstrap_seed": 43,
+      "bootstrap_replicates": 2000,
+      "both_correct": 324,
+      "a_only_correct": 17,
+      "b_only_correct": 27,
+      "both_wrong": 22,
+      "prediction_disagreements": 44,
+      "mcnemar_exact_image_level_p_unadjusted": 0.17417114727072658,
+      "metrics": {
+        "accuracy": {
+          "a": 0.8743589743589744,
+          "b": 0.9,
+          "b_minus_a": 0.02564102564102566,
+          "a_95ci": [
+            0.8223379047369074,
+            0.9168817956280141
+          ],
+          "b_95ci": [
+            0.8537633798984035,
+            0.9413350340136054
+          ],
+          "difference_95ci_proxy_group": [
+            -0.006898151852148184,
+            0.06452484742807313
+          ]
+        },
+        "macro_f1": {
+          "a": 0.8560766386250838,
+          "b": 0.8921850079744817,
+          "b_minus_a": 0.036108369349397984,
+          "a_95ci": [
+            0.8006197809172408,
+            0.9014723359604124
+          ],
+          "b_95ci": [
+            0.8423625040694089,
+            0.9351832498738357
+          ],
+          "difference_95ci_proxy_group": [
+            -0.0005147722506363916,
+            0.07921211842742366
+          ]
+        },
+        "recall": {
+          "a": 0.6824324324324325,
+          "b": 0.831081081081081,
+          "b_minus_a": 0.14864864864864857,
+          "a_95ci": [
+            0.5812457770270271,
+            0.7801418439716312
+          ],
+          "b_95ci": [
+            0.7232630035696073,
+            0.917306107735091
+          ],
+          "difference_95ci_proxy_group": [
+            0.07534246575342463,
+            0.22517022665796102
+          ]
+        },
+        "specificity": {
+          "a": 0.9917355371900827,
+          "b": 0.9421487603305785,
+          "b_minus_a": -0.04958677685950419,
+          "a_95ci": [
+            0.9781659388646288,
+            1.0
+          ],
+          "b_95ci": [
+            0.9126984126984127,
+            0.9701492537313433
+          ],
+          "difference_95ci_proxy_group": [
+            -0.07583097071767096,
+            -0.023883137999871275
+          ]
+        },
+        "probability_roc_auc": {
+          "a": 0.9521722135358497,
+          "b": 0.9487938351574715,
+          "b_minus_a": -0.0033783783783781773,
+          "a_95ci": [
+            0.8973512331810988,
+            0.9882475574890632
+          ],
+          "b_95ci": [
+            0.8902955016001463,
+            0.988001768696881
+          ],
+          "difference_95ci_proxy_group": [
+            -0.019539937886506674,
+            0.01342774224944871
+          ]
+        },
+        "brier_score_binary": {
+          "a": 0.09517151391025087,
+          "b": 0.09504122720484437,
+          "b_minus_a": -0.00013028670540650433,
+          "a_95ci": [
+            0.06645968581091091,
+            0.1329934250490267
+          ],
+          "b_95ci": [
+            0.07590106629383059,
+            0.12089941049141491
+          ],
+          "difference_95ci_proxy_group": [
+            -0.020755575132224705,
+            0.017645774072364884
+          ]
+        }
+      },
+      "mcnemar_exact_image_level_p_holm_six_tests": 0.5225134418121797
+    },
+    {
+      "task": "type",
+      "model_a": "convnextv2",
+      "model_b": "swinv2",
+      "n": 390,
+      "filename_proxy_groups": 202,
+      "bootstrap_seed": 43,
+      "bootstrap_replicates": 2000,
+      "both_correct": 333,
+      "a_only_correct": 19,
+      "b_only_correct": 18,
+      "both_wrong": 20,
+      "prediction_disagreements": 37,
+      "mcnemar_exact_image_level_p_unadjusted": 1.0,
+      "metrics": {
+        "accuracy": {
+          "a": 0.9025641025641026,
+          "b": 0.9,
+          "b_minus_a": -0.002564102564102555,
+          "a_95ci": [
+            0.8527117739579823,
+            0.9416093827510452
+          ],
+          "b_95ci": [
+            0.8537633798984035,
+            0.9413350340136054
+          ],
+          "difference_95ci_proxy_group": [
+            -0.03170828493999228,
+            0.028066634751587036
+          ]
+        },
+        "macro_f1": {
+          "a": 0.8919951026119404,
+          "b": 0.8921850079744817,
+          "b_minus_a": 0.00018990536254137602,
+          "a_95ci": [
+            0.8385972963186131,
+            0.9336413601586772
+          ],
+          "b_95ci": [
+            0.8423625040694089,
+            0.9351832498738357
+          ],
+          "difference_95ci_proxy_group": [
+            -0.03216975096931868,
+            0.03366961278099038
+          ]
+        },
+        "recall": {
+          "a": 0.777027027027027,
+          "b": 0.831081081081081,
+          "b_minus_a": 0.05405405405405406,
+          "a_95ci": [
+            0.6710484676882078,
+            0.8680694951338199
+          ],
+          "b_95ci": [
+            0.7232630035696073,
+            0.917306107735091
+          ],
+          "difference_95ci_proxy_group": [
+            0.0,
+            0.1095890410958904
+          ]
+        },
+        "specificity": {
+          "a": 0.9793388429752066,
+          "b": 0.9421487603305785,
+          "b_minus_a": -0.037190082644628086,
+          "a_95ci": [
+            0.9596321246677353,
+            0.9957987588340775
+          ],
+          "b_95ci": [
+            0.9126984126984127,
+            0.9701492537313433
+          ],
+          "difference_95ci_proxy_group": [
+            -0.07000276752767523,
+            -0.00390625
+          ]
+        },
+        "probability_roc_auc": {
+          "a": 0.9563602859057403,
+          "b": 0.9487938351574715,
+          "b_minus_a": -0.007566450748268783,
+          "a_95ci": [
+            0.9024484274567498,
+            0.9898658480270023
+          ],
+          "b_95ci": [
+            0.8902955016001463,
+            0.988001768696881
+          ],
+          "difference_95ci_proxy_group": [
+            -0.022181040347215086,
+            0.004862251912960388
+          ]
+        },
+        "brier_score_binary": {
+          "a": 0.08528514260354624,
+          "b": 0.09504122720484437,
+          "b_minus_a": 0.009756084601298134,
+          "a_95ci": [
+            0.06282563031242504,
+            0.11788155695479198
+          ],
+          "b_95ci": [
+            0.07590106629383059,
+            0.12089941049141491
+          ],
+          "difference_95ci_proxy_group": [
+            -0.0031917367837673767,
+            0.021138145875358935
+          ]
+        }
+      },
+      "mcnemar_exact_image_level_p_holm_six_tests": 1.0
+    }
+  ],
+  "sensitivity": {
+    "detection": {
+      "official_full": {
+        "n": 624,
+        "class_counts": [
+          234,
+          390
+        ],
+        "filename_proxy_groups": 427,
+        "models": {
+          "davit": {
+            "accuracy": 0.9615384615384616,
+            "macro_f1": 0.9586846170823218,
+            "recall": 0.9794871794871794,
+            "specificity": 0.9316239316239316,
+            "probability_roc_auc": 0.9925432829278984,
+            "brier_score_binary": 0.03587829652176415,
+            "ece_top_label": 0.03722630942863752,
+            "confusion_matrix": [
+              [
+                218,
+                16
+              ],
+              [
+                8,
+                382
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.8477564102564102,
+            "macro_f1": 0.8189232531500573,
+            "recall": 0.9974358974358974,
+            "specificity": 0.5982905982905983,
+            "probability_roc_auc": 0.9710716633793557,
+            "brier_score_binary": 0.12969100458754276,
+            "ece_top_label": 0.12075823007942263,
+            "confusion_matrix": [
+              [
+                140,
+                94
+              ],
+              [
+                1,
+                389
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.8477564102564102,
+            "macro_f1": 0.8189232531500573,
+            "recall": 0.9974358974358974,
+            "specificity": 0.5982905982905983,
+            "probability_roc_auc": 0.9694827964058733,
+            "brier_score_binary": 0.1353347796386404,
+            "ece_top_label": 0.12780918025088894,
+            "confusion_matrix": [
+              [
+                140,
+                94
+              ],
+              [
+                1,
+                389
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": -0.11378205128205132,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.14622647126483446,
+              -0.08433543394563948
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": -0.11378205128205132,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.14741076378332946,
+              -0.08594889215636567
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.0,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.023299920717299798,
+              0.021911816812826633
+            ]
+          }
+        ]
+      },
+      "identifier_overlap": {
+        "n": 320,
+        "class_counts": [
+          0,
+          320
+        ],
+        "filename_proxy_groups": 170,
+        "models": {
+          "davit": {
+            "accuracy": 0.978125,
+            "macro_f1": null,
+            "recall": 0.978125,
+            "specificity": null,
+            "probability_roc_auc": null,
+            "brier_score_binary": 0.020016301489753485,
+            "ece_top_label": 0.021462915393112812,
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                313
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.996875,
+            "macro_f1": null,
+            "recall": 0.996875,
+            "specificity": null,
+            "probability_roc_auc": null,
+            "brier_score_binary": 0.0024627719424491377,
+            "ece_top_label": 0.006059660576283895,
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                319
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.996875,
+            "macro_f1": null,
+            "recall": 0.996875,
+            "specificity": null,
+            "probability_roc_auc": null,
+            "brier_score_binary": 0.004103334076881045,
+            "ece_top_label": 0.006053957721451281,
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                319
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": 0.018749999999999933,
+            "accuracy_difference_95ci_proxy_group": [
+              0.00303951367781155,
+              0.03729051164264215
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.018749999999999933,
+            "accuracy_difference_95ci_proxy_group": [
+              0.005987577084636697,
+              0.03536977491961415
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.0,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.009202453987730062,
+              0.00967820231756968
+            ]
+          }
+        ]
+      },
+      "no_identifier_overlap": {
+        "n": 304,
+        "class_counts": [
+          234,
+          70
+        ],
+        "filename_proxy_groups": 257,
+        "models": {
+          "davit": {
+            "accuracy": 0.944078947368421,
+            "macro_f1": 0.9263974934130884,
+            "recall": 0.9857142857142858,
+            "specificity": 0.9316239316239316,
+            "probability_roc_auc": 0.9932234432234432,
+            "brier_score_binary": 0.052575133397564845,
+            "ece_top_label": 0.05381935578182155,
+            "confusion_matrix": [
+              [
+                218,
+                16
+              ],
+              [
+                1,
+                69
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.6907894736842105,
+            "macro_f1": 0.6734768499474382,
+            "recall": 1.0,
+            "specificity": 0.5982905982905983,
+            "probability_roc_auc": 0.9677655677655678,
+            "brier_score_binary": 0.2636154600034308,
+            "ece_top_label": 0.24889058516366439,
+            "confusion_matrix": [
+              [
+                140,
+                94
+              ],
+              [
+                0,
+                70
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.6907894736842105,
+            "macro_f1": 0.6734768499474382,
+            "recall": 1.0,
+            "specificity": 0.5982905982905983,
+            "probability_roc_auc": 0.9560439560439562,
+            "brier_score_binary": 0.2734731433878608,
+            "ece_top_label": 0.26107586207602734,
+            "confusion_matrix": [
+              [
+                140,
+                94
+              ],
+              [
+                0,
+                70
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": -0.2532894736842105,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.31456953642384106,
+              -0.19937644619406797
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": -0.2532894736842105,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.31182886823400763,
+              -0.20131808846519328
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.0,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.045618050407709415,
+              0.04501607717041801
+            ]
+          }
+        ]
+      },
+      "strict_no_detected_overlap": {
+        "n": 304,
+        "class_counts": [
+          234,
+          70
+        ],
+        "filename_proxy_groups": 257,
+        "models": {
+          "davit": {
+            "accuracy": 0.944078947368421,
+            "macro_f1": 0.9263974934130884,
+            "recall": 0.9857142857142858,
+            "specificity": 0.9316239316239316,
+            "probability_roc_auc": 0.9932234432234432,
+            "brier_score_binary": 0.052575133397564845,
+            "ece_top_label": 0.05381935578182155,
+            "confusion_matrix": [
+              [
+                218,
+                16
+              ],
+              [
+                1,
+                69
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.6907894736842105,
+            "macro_f1": 0.6734768499474382,
+            "recall": 1.0,
+            "specificity": 0.5982905982905983,
+            "probability_roc_auc": 0.9677655677655678,
+            "brier_score_binary": 0.2636154600034308,
+            "ece_top_label": 0.24889058516366439,
+            "confusion_matrix": [
+              [
+                140,
+                94
+              ],
+              [
+                0,
+                70
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.6907894736842105,
+            "macro_f1": 0.6734768499474382,
+            "recall": 1.0,
+            "specificity": 0.5982905982905983,
+            "probability_roc_auc": 0.9560439560439562,
+            "brier_score_binary": 0.2734731433878608,
+            "ece_top_label": 0.26107586207602734,
+            "confusion_matrix": [
+              [
+                140,
+                94
+              ],
+              [
+                0,
+                70
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": -0.2532894736842105,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.31456953642384106,
+              -0.19937644619406797
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": -0.2532894736842105,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.31182886823400763,
+              -0.20131808846519328
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.0,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.045618050407709415,
+              0.04501607717041801
+            ]
+          }
+        ]
+      },
+      "same_label_identifier_overlap": {
+        "n": 0
+      },
+      "other_label_identifier_only": {
+        "n": 320,
+        "class_counts": [
+          0,
+          320
+        ],
+        "filename_proxy_groups": 170,
+        "models": {
+          "davit": {
+            "accuracy": 0.978125,
+            "macro_f1": null,
+            "recall": 0.978125,
+            "specificity": null,
+            "probability_roc_auc": null,
+            "brier_score_binary": 0.020016301489753485,
+            "ece_top_label": 0.021462915393112812,
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                313
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.996875,
+            "macro_f1": null,
+            "recall": 0.996875,
+            "specificity": null,
+            "probability_roc_auc": null,
+            "brier_score_binary": 0.0024627719424491377,
+            "ece_top_label": 0.006059660576283895,
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                319
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.996875,
+            "macro_f1": null,
+            "recall": 0.996875,
+            "specificity": null,
+            "probability_roc_auc": null,
+            "brier_score_binary": 0.004103334076881045,
+            "ece_top_label": 0.006053957721451281,
+            "confusion_matrix": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                319
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": 0.018749999999999933,
+            "accuracy_difference_95ci_proxy_group": [
+              0.00303951367781155,
+              0.03729051164264215
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.018749999999999933,
+            "accuracy_difference_95ci_proxy_group": [
+              0.005987577084636697,
+              0.03536977491961415
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.0,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.009202453987730062,
+              0.00967820231756968
+            ]
+          }
+        ]
+      }
+    },
+    "type": {
+      "official_full": {
+        "n": 390,
+        "class_counts": [
+          242,
+          148
+        ],
+        "filename_proxy_groups": 202,
+        "models": {
+          "davit": {
+            "accuracy": 0.8743589743589744,
+            "macro_f1": 0.8560766386250838,
+            "recall": 0.6824324324324325,
+            "specificity": 0.9917355371900827,
+            "probability_roc_auc": 0.9521722135358497,
+            "brier_score_binary": 0.09517151391025087,
+            "ece_top_label": 0.03670743031379507,
+            "confusion_matrix": [
+              [
+                240,
+                2
+              ],
+              [
+                47,
+                101
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.9025641025641026,
+            "macro_f1": 0.8919951026119404,
+            "recall": 0.777027027027027,
+            "specificity": 0.9793388429752066,
+            "probability_roc_auc": 0.9563602859057403,
+            "brier_score_binary": 0.08528514260354624,
+            "ece_top_label": 0.10399834534081702,
+            "confusion_matrix": [
+              [
+                237,
+                5
+              ],
+              [
+                33,
+                115
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.9,
+            "macro_f1": 0.8921850079744817,
+            "recall": 0.831081081081081,
+            "specificity": 0.9421487603305785,
+            "probability_roc_auc": 0.9487938351574715,
+            "brier_score_binary": 0.09504122720484437,
+            "ece_top_label": 0.14484312997605556,
+            "confusion_matrix": [
+              [
+                228,
+                14
+              ],
+              [
+                25,
+                123
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": 0.028205128205128216,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.0050781045580616455,
+              0.06497347388728124
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.02564102564102566,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.007594936708860759,
+              0.06395526091888826
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": -0.002564102564102555,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.0342150515176831,
+              0.030055158387772705
+            ]
+          }
+        ]
+      },
+      "identifier_overlap": {
+        "n": 320,
+        "class_counts": [
+          194,
+          126
+        ],
+        "filename_proxy_groups": 170,
+        "models": {
+          "davit": {
+            "accuracy": 0.86875,
+            "macro_f1": 0.8518779756656675,
+            "recall": 0.6746031746031746,
+            "specificity": 0.9948453608247423,
+            "probability_roc_auc": 0.9505400098183603,
+            "brier_score_binary": 0.09821382432968409,
+            "ece_top_label": 0.03347139360848815,
+            "confusion_matrix": [
+              [
+                193,
+                1
+              ],
+              [
+                41,
+                85
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.89375,
+            "macro_f1": 0.8832417582417582,
+            "recall": 0.753968253968254,
+            "specificity": 0.9845360824742269,
+            "probability_roc_auc": 0.9540991654393716,
+            "brier_score_binary": 0.08875634090006204,
+            "ece_top_label": 0.09690783014957563,
+            "confusion_matrix": [
+              [
+                191,
+                3
+              ],
+              [
+                31,
+                95
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.9,
+            "macro_f1": 0.8929721142188218,
+            "recall": 0.8174603174603174,
+            "specificity": 0.9536082474226805,
+            "probability_roc_auc": 0.9438307969235804,
+            "brier_score_binary": 0.09806080550495286,
+            "ece_top_label": 0.14105990628013387,
+            "confusion_matrix": [
+              [
+                185,
+                9
+              ],
+              [
+                23,
+                103
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": 0.025000000000000022,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.00967741935483871,
+              0.06194932497900651
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.03125,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.0030866586400642125,
+              0.07094649084568438
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.006249999999999978,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.023462135587372777,
+              0.03739037895275889
+            ]
+          }
+        ]
+      },
+      "no_identifier_overlap": {
+        "n": 70,
+        "class_counts": [
+          48,
+          22
+        ],
+        "filename_proxy_groups": 32,
+        "models": {
+          "davit": {
+            "accuracy": 0.9,
+            "macro_f1": 0.8756029449098757,
+            "recall": 0.7272727272727273,
+            "specificity": 0.9791666666666666,
+            "probability_roc_auc": 0.9678030303030303,
+            "brier_score_binary": 0.08126380913569901,
+            "ece_top_label": 0.08308071057711329,
+            "confusion_matrix": [
+              [
+                47,
+                1
+              ],
+              [
+                6,
+                16
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.9428571428571428,
+            "macro_f1": 0.9337121212121212,
+            "recall": 0.9090909090909091,
+            "specificity": 0.9583333333333334,
+            "probability_roc_auc": 0.9895833333333333,
+            "brier_score_binary": 0.06941680753375966,
+            "ece_top_label": 0.16099469986345086,
+            "confusion_matrix": [
+              [
+                46,
+                2
+              ],
+              [
+                2,
+                20
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.9,
+            "macro_f1": 0.8878975062914665,
+            "recall": 0.9090909090909091,
+            "specificity": 0.8958333333333334,
+            "probability_roc_auc": 0.9876893939393939,
+            "brier_score_binary": 0.0812374406900626,
+            "ece_top_label": 0.1709038215024131,
+            "confusion_matrix": [
+              [
+                43,
+                5
+              ],
+              [
+                2,
+                20
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": 0.042857142857142816,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.04479308005427408,
+              0.15254237288135594
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.0,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.09461068211068212,
+              0.11940298507462686
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": -0.042857142857142816,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.13637920298879203,
+              0.05555555555555555
+            ]
+          }
+        ]
+      },
+      "strict_no_detected_overlap": {
+        "n": 70,
+        "class_counts": [
+          48,
+          22
+        ],
+        "filename_proxy_groups": 32,
+        "models": {
+          "davit": {
+            "accuracy": 0.9,
+            "macro_f1": 0.8756029449098757,
+            "recall": 0.7272727272727273,
+            "specificity": 0.9791666666666666,
+            "probability_roc_auc": 0.9678030303030303,
+            "brier_score_binary": 0.08126380913569901,
+            "ece_top_label": 0.08308071057711329,
+            "confusion_matrix": [
+              [
+                47,
+                1
+              ],
+              [
+                6,
+                16
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.9428571428571428,
+            "macro_f1": 0.9337121212121212,
+            "recall": 0.9090909090909091,
+            "specificity": 0.9583333333333334,
+            "probability_roc_auc": 0.9895833333333333,
+            "brier_score_binary": 0.06941680753375966,
+            "ece_top_label": 0.16099469986345086,
+            "confusion_matrix": [
+              [
+                46,
+                2
+              ],
+              [
+                2,
+                20
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.9,
+            "macro_f1": 0.8878975062914665,
+            "recall": 0.9090909090909091,
+            "specificity": 0.8958333333333334,
+            "probability_roc_auc": 0.9876893939393939,
+            "brier_score_binary": 0.0812374406900626,
+            "ece_top_label": 0.1709038215024131,
+            "confusion_matrix": [
+              [
+                43,
+                5
+              ],
+              [
+                2,
+                20
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": 0.042857142857142816,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.04479308005427408,
+              0.15254237288135594
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.0,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.09461068211068212,
+              0.11940298507462686
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": -0.042857142857142816,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.13637920298879203,
+              0.05555555555555555
+            ]
+          }
+        ]
+      },
+      "same_label_identifier_overlap": {
+        "n": 0
+      },
+      "other_label_identifier_only": {
+        "n": 320,
+        "class_counts": [
+          194,
+          126
+        ],
+        "filename_proxy_groups": 170,
+        "models": {
+          "davit": {
+            "accuracy": 0.86875,
+            "macro_f1": 0.8518779756656675,
+            "recall": 0.6746031746031746,
+            "specificity": 0.9948453608247423,
+            "probability_roc_auc": 0.9505400098183603,
+            "brier_score_binary": 0.09821382432968409,
+            "ece_top_label": 0.03347139360848815,
+            "confusion_matrix": [
+              [
+                193,
+                1
+              ],
+              [
+                41,
+                85
+              ]
+            ]
+          },
+          "convnextv2": {
+            "accuracy": 0.89375,
+            "macro_f1": 0.8832417582417582,
+            "recall": 0.753968253968254,
+            "specificity": 0.9845360824742269,
+            "probability_roc_auc": 0.9540991654393716,
+            "brier_score_binary": 0.08875634090006204,
+            "ece_top_label": 0.09690783014957563,
+            "confusion_matrix": [
+              [
+                191,
+                3
+              ],
+              [
+                31,
+                95
+              ]
+            ]
+          },
+          "swinv2": {
+            "accuracy": 0.9,
+            "macro_f1": 0.8929721142188218,
+            "recall": 0.8174603174603174,
+            "specificity": 0.9536082474226805,
+            "probability_roc_auc": 0.9438307969235804,
+            "brier_score_binary": 0.09806080550495286,
+            "ece_top_label": 0.14105990628013387,
+            "confusion_matrix": [
+              [
+                185,
+                9
+              ],
+              [
+                23,
+                103
+              ]
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "model_a": "davit",
+            "model_b": "convnextv2",
+            "accuracy_difference": 0.025000000000000022,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.00967741935483871,
+              0.06194932497900651
+            ]
+          },
+          {
+            "model_a": "davit",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.03125,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.0030866586400642125,
+              0.07094649084568438
+            ]
+          },
+          {
+            "model_a": "convnextv2",
+            "model_b": "swinv2",
+            "accuracy_difference": 0.006249999999999978,
+            "accuracy_difference_95ci_proxy_group": [
+              -0.023462135587372777,
+              0.03739037895275889
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "notes": [
+    "All results are fixed-checkpoint comparisons; no thresholds or weights changed.",
+    "Image-level McNemar tests assume pair independence. Holm adjusts the six full-test accuracy comparisons but does not address clustering.",
+    "Unadjusted percentile bootstrap intervals resample filename proxy groups, not verified patients; all comparisons are exploratory.",
+    "Overlap subsets are post-hoc, not independent test sets. Exact hash checks cannot rule out near-duplicates or repeated patients.",
+    "DAViT was medically domain-adapted; candidates are ImageNet-pretrained frozen backbones. Classification inference devices differ.",
+    "Equal aggregate confusion matrices do not imply equal per-image predictions."
+  ]
+}
